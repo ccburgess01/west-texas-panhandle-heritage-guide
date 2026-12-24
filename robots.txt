@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ccburgess01.github.io/west-texas-panhandle-heritage-guide/sitemap.xml

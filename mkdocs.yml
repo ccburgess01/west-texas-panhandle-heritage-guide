@@ -1,0 +1,16 @@
+site_name: West Texas Panhandle Heritage & Resilience Guide (2026)
+site_description: Multi-chapter 2026 civic, historic preservation, severe-weather engineering, and homeowner resilience reference for Amarillo, Lubbock, and Odessa, Texas.
+site_url: https://ccburgess01.github.io/west-texas-panhandle-heritage-guide/
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
+  - Panhandle Civic & Venues: amarillo-panhandle-civic-guide.md
+  - Lubbock & South Plains: lubbock-south-plains-resilience.md
+  - Odessa & Permian Basin: odessa-permian-preservation.md
+  - Storm Scales & Preparedness: building-envelope-storm-standards.md
+  - Building Envelope Physics: building-envelope-physics.md
+  - Texas Insurance Reference: texas-homeowner-insurance-reference.md
+  - Regional Comparative Almanac: regional-comparative-almanac.md
+  - County Civic Profiles: county-profiles-and-municipal-directory.md
+  - Technical Glossary: technical-glossary.md
